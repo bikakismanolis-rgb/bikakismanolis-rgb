@@ -2,7 +2,7 @@
 
 ERP & Production Systems Specialist · Operations software built with AI
 
-Heraklion, Crete, Greece · Open to remote work  
+Heraklion, Crete, Greece  
 [LinkedIn](https://www.linkedin.com/in/emmanouil-manolis-bikakis-4269b524a)
 
 I am an Industrial Management & Technology graduate (University of Piraeus), with postgraduate coursework in Logistics and Supply Chain Management. I worked in accounting, imports, warehousing and store management before moving into data and ERP work. Since 2025 I design and deliver applications with AI tools, mainly Claude and Claude Code. I decide what gets built and why, test it with the people who use it, and train them on it.
