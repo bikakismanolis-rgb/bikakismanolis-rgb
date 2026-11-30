@@ -29,8 +29,8 @@ A small ERP for a pizzeria: suppliers, recipes, purchases, sales, stock and cost
 **Production management system** (employer-owned)  
 Used every day by the management, the project managers and the shop floor of the woodworking company where I work. I can describe it and what it changed, but the code and data belong to the company.
 
-**Benchio**  
-An online MRP for small workshops and production teams (woodwork, furniture, metalwork). Many companies share one app and each sees only its own data. Demo available on request.
+**[Benchio](https://bikakismanolis-rgb.github.io/)** · [live](https://benchio.vercel.app/welcome)  
+An online MRP for small workshops and production teams (woodwork, furniture, metalwork). Many companies share one app and each sees only its own data. Case study with screens: [bikakismanolis-rgb.github.io](https://bikakismanolis-rgb.github.io/).
 
 **RouteLock**  
 A GPS navigation app, in the style of Google Maps.
