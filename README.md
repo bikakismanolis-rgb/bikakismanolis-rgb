@@ -1,6 +1,6 @@
 # Emmanouil (Manolis) Bikakis
 
-Data Analyst · ERP Specialist · Business applications built with AI
+ERP & Production Systems Specialist · Operations software built with AI
 
 Heraklion, Crete, Greece · Open to remote work  
 [LinkedIn](https://www.linkedin.com/in/emmanouil-manolis-bikakis-4269b524a)
